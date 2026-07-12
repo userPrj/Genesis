@@ -17,6 +17,17 @@ Genesis does not contain a generated project. NeuralOS is intended to be the fir
 
 The repository separates command-line entry points, parsing, AST representation, compilation, rendering, graph, brain, templates, GitHub integration, and shared utilities into dedicated packages. The portal is a separate React application. Package behavior is deliberately not implemented in this skeleton.
 
+## Repository Governance
+
+Genesis engineering is governed by a constitutional hierarchy. Governance defines how the repository evolves — not how it runs.
+
+| Artifact | Description |
+| --- | --- |
+| [Architecture Ledger](governance/ARCHITECTURE-LEDGER.md) | Architecture freezes, approved tasks, and current milestone |
+| [Engineering Constitution](governance/constitution/CONST-0001.md) | Highest normative engineering artifact (`CONST-0001` v1.0) |
+
+See [governance/README.md](governance/README.md) for the full governance hierarchy.
+
 ## Commands
 
 - `pnpm build`

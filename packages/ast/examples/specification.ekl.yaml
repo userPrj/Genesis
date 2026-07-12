@@ -1,0 +1,23 @@
+metadata:
+  id: SPEC-0001
+  title: EKL Specification Example
+  owner: genesis
+  status: draft
+  version: 0.1.0
+  created: 2026-07-12T00:00:00Z
+  updated: 2026-07-12T00:00:00Z
+  depends:
+    - DOC-0001
+  references:
+    - id: DOC-0001
+      relationship: references
+  produces: []
+  tags:
+    - specification
+sections:
+  - title: Scope
+    content: Example EKL artifact content.
+    sections: []
+relationships:
+  - type: references
+    target: DOC-0001

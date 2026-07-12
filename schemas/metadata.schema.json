@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genesis.dev/schemas/ekl/metadata.schema.json",
+  "title": "EKL Metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "owner",
+    "status",
+    "version",
+    "created",
+    "updated",
+    "depends",
+    "references",
+    "produces",
+    "tags"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(?:(?:DOC|SPEC|ADR|RFC|NOS|MM|PATTERN)-[0-9]{4}|TASK-[0-9]{6})$"
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "owner": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "minLength": 1 },
+    "created": { "type": "string", "format": "date-time" },
+    "updated": { "type": "string", "format": "date-time" },
+    "depends": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(?:(?:DOC|SPEC|ADR|RFC|NOS|MM|PATTERN)-[0-9]{4}|TASK-[0-9]{6})$"
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": { "$ref": "reference.schema.json" }
+    },
+    "produces": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

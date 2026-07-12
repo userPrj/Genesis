@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genesis.dev/schemas/ekl/reference.schema.json",
+  "title": "EKL Reference",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(?:(?:DOC|SPEC|ADR|RFC|NOS|MM|PATTERN)-[0-9]{4}|TASK-[0-9]{6})$"
+    },
+    "relationship": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "id": "KG-0002",
+    "version": { "value": "0.1.0" }
+  },
+  "nodes": [
+    {
+      "id": { "value": "SPEC-0001" },
+      "type": { "value": "specification" }
+    },
+    {
+      "id": { "value": "TASK-000001" },
+      "type": { "value": "task" }
+    }
+  ],
+  "edges": [
+    {
+      "type": { "value": "relationship" },
+      "relationship": { "value": "implements" },
+      "source": { "value": "TASK-000001" },
+      "target": { "value": "SPEC-0001" }
+    }
+  ],
+  "statistics": {
+    "nodeCount": 2,
+    "edgeCount": 1
+  }
+}

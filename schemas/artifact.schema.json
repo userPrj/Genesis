@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genesis.dev/schemas/ekl/artifact.schema.json",
+  "title": "EKL Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["metadata", "sections", "relationships"],
+  "properties": {
+    "metadata": { "$ref": "metadata.schema.json" },
+    "sections": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/section" }
+    },
+    "relationships": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/relationship" }
+    }
+  },
+  "$defs": {
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "content", "sections"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "content": { "type": "string" },
+        "sections": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/section" }
+        }
+      }
+    },
+    "relationship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "target"],
+      "properties": {
+        "type": { "type": "string", "minLength": 1 },
+        "target": {
+          "type": "string",
+          "pattern": "^(?:(?:DOC|SPEC|ADR|RFC|NOS|MM|PATTERN)-[0-9]{4}|TASK-[0-9]{6})$"
+        }
+      }
+    }
+  }
+}

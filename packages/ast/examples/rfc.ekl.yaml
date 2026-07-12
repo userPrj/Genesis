@@ -1,0 +1,23 @@
+metadata:
+  id: RFC-0001
+  title: EKL RFC Example
+  owner: genesis
+  status: draft
+  version: 0.1.0
+  created: 2026-07-12T00:00:00Z
+  updated: 2026-07-12T00:00:00Z
+  depends:
+    - SPEC-0001
+  references:
+    - id: SPEC-0001
+      relationship: references
+  produces: []
+  tags:
+    - rfc
+sections:
+  - title: Proposal
+    content: Example EKL artifact content.
+    sections: []
+relationships:
+  - type: references
+    target: SPEC-0001

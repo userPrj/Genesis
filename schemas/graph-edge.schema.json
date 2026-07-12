@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genesis.dev/schemas/graph-edge.schema.json",
+  "title": "Genesis Knowledge Graph Edge",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "relationship", "source", "target"],
+  "properties": {
+    "type": { "$ref": "#/$defs/value" },
+    "relationship": { "$ref": "#/$defs/value" },
+    "source": { "$ref": "#/$defs/value" },
+    "target": { "$ref": "#/$defs/value" }
+  },
+  "$defs": {
+    "value": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value"],
+      "properties": {
+        "value": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

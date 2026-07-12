@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "id": "KG-0004",
+    "version": { "value": "0.1.0" }
+  },
+  "nodes": [
+    {
+      "id": { "value": "DOC-0001" },
+      "type": { "value": "document" }
+    },
+    {
+      "id": { "value": "SPEC-0001" },
+      "type": { "value": "specification" }
+    },
+    {
+      "id": { "value": "KN-0001" },
+      "type": { "value": "concept" }
+    },
+    {
+      "id": { "value": "TASK-000001" },
+      "type": { "value": "task" }
+    },
+    {
+      "id": { "value": "KN-0002" },
+      "type": { "value": "concept" }
+    }
+  ],
+  "edges": [
+    {
+      "type": { "value": "relationship" },
+      "relationship": { "value": "references" },
+      "source": { "value": "SPEC-0001" },
+      "target": { "value": "DOC-0001" }
+    },
+    {
+      "type": { "value": "relationship" },
+      "relationship": { "value": "contains" },
+      "source": { "value": "SPEC-0001" },
+      "target": { "value": "KN-0001" }
+    },
+    {
+      "type": { "value": "relationship" },
+      "relationship": { "value": "depends" },
+      "source": { "value": "TASK-000001" },
+      "target": { "value": "SPEC-0001" }
+    },
+    {
+      "type": { "value": "relationship" },
+      "relationship": { "value": "implements" },
+      "source": { "value": "TASK-000001" },
+      "target": { "value": "SPEC-0001" }
+    },
+    {
+      "type": { "value": "relationship" },
+      "relationship": { "value": "contains" },
+      "source": { "value": "TASK-000001" },
+      "target": { "value": "KN-0002" }
+    }
+  ],
+  "statistics": {
+    "nodeCount": 5,
+    "edgeCount": 5
+  }
+}

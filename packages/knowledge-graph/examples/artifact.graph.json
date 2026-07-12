@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "id": "KG-0003",
+    "version": { "value": "0.1.0" }
+  },
+  "nodes": [
+    {
+      "id": { "value": "DOC-0001" },
+      "type": { "value": "artifact" }
+    },
+    {
+      "id": { "value": "KN-0001" },
+      "type": { "value": "concept" }
+    }
+  ],
+  "edges": [
+    {
+      "type": { "value": "relationship" },
+      "relationship": { "value": "contains" },
+      "source": { "value": "DOC-0001" },
+      "target": { "value": "KN-0001" }
+    }
+  ],
+  "statistics": {
+    "nodeCount": 2,
+    "edgeCount": 1
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genesis.dev/schemas/semantic-artifact.schema.json",
+  "title": "Genesis Semantic Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "version",
+    "status",
+    "sections",
+    "dependencies",
+    "relationships",
+    "references",
+    "knowledgeNodes"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "$ref": "#/$defs/value" },
+    "version": { "$ref": "#/$defs/value" },
+    "status": { "$ref": "#/$defs/value" },
+    "sections": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/section" }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/dependency" }
+    },
+    "relationships": {
+      "type": "array",
+      "items": { "$ref": "semantic-relationship.schema.json" }
+    },
+    "references": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/reference" }
+    },
+    "knowledgeNodes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/knowledgeNode" }
+    }
+  },
+  "$defs": {
+    "value": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value"],
+      "properties": { "value": { "type": "string", "minLength": 1 } }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["artifactId"],
+      "properties": { "artifactId": { "type": "string", "minLength": 1 } }
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["artifactId", "relationship"],
+      "properties": {
+        "artifactId": { "type": "string", "minLength": 1 },
+        "relationship": { "type": "string", "minLength": 1 }
+      }
+    },
+    "knowledgeNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "artifactId"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "artifactId": { "type": "string", "minLength": 1 }
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "content", "sections"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "content": { "type": "string" },
+        "sections": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/section" }
+        }
+      }
+    }
+  }
+}

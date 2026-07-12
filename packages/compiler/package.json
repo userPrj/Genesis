@@ -1,0 +1,28 @@
+{
+  "name": "@genesis/compiler",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "check-types": "tsc -b --pretty false",
+    "lint": "eslint src --max-warnings 0",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@genesis/ast": "workspace:*",
+    "@genesis/brain": "workspace:*",
+    "@genesis/github": "workspace:*",
+    "@genesis/graph": "workspace:*",
+    "@genesis/parser": "workspace:*",
+    "@genesis/renderer": "workspace:*",
+    "@genesis/shared": "workspace:*",
+    "@genesis/templates": "workspace:*"
+  }
+}

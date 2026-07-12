@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "composite": true, "rootDir": "src", "outDir": "dist" },
+  "include": ["src"],
+  "references": [
+    { "path": "../ast" },
+    { "path": "../brain" },
+    { "path": "../github" },
+    { "path": "../graph" },
+    { "path": "../parser" },
+    { "path": "../renderer" },
+    { "path": "../shared" },
+    { "path": "../templates" }
+  ]
+}

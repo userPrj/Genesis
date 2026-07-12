@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "id": "KG-0001",
+    "version": { "value": "0.1.0" }
+  },
+  "nodes": [
+    {
+      "id": { "value": "DOC-0001" },
+      "type": { "value": "artifact" }
+    }
+  ],
+  "edges": [],
+  "statistics": {
+    "nodeCount": 1,
+    "edgeCount": 0
+  }
+}

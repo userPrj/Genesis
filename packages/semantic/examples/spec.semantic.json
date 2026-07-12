@@ -1,0 +1,11 @@
+{
+  "id": "SPEC-0001",
+  "type": { "value": "specification" },
+  "version": { "value": "0.1.0" },
+  "status": { "value": "draft" },
+  "sections": [],
+  "dependencies": [{ "artifactId": "DOC-0001" }],
+  "relationships": [{ "type": "references", "targetArtifactId": "DOC-0001" }],
+  "references": [{ "artifactId": "DOC-0001", "relationship": "references" }],
+  "knowledgeNodes": [{ "id": "KN-0001", "artifactId": "SPEC-0001" }]
+}

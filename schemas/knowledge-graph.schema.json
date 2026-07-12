@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genesis.dev/schemas/knowledge-graph.schema.json",
+  "title": "Genesis Knowledge Graph",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["metadata", "nodes", "edges", "statistics"],
+  "properties": {
+    "metadata": { "$ref": "#/$defs/metadata" },
+    "nodes": {
+      "type": "array",
+      "items": { "$ref": "graph-node.schema.json" }
+    },
+    "edges": {
+      "type": "array",
+      "items": { "$ref": "graph-edge.schema.json" }
+    },
+    "statistics": { "$ref": "#/$defs/statistics" }
+  },
+  "$defs": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value"],
+          "properties": {
+            "value": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "statistics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nodeCount", "edgeCount"],
+      "properties": {
+        "nodeCount": { "type": "number", "minimum": 0 },
+        "edgeCount": { "type": "number", "minimum": 0 }
+      }
+    }
+  }
+}

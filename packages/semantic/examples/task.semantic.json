@@ -1,0 +1,11 @@
+{
+  "id": "TASK-000001",
+  "type": { "value": "task" },
+  "version": { "value": "0.1.0" },
+  "status": { "value": "draft" },
+  "sections": [],
+  "dependencies": [{ "artifactId": "SPEC-0001" }],
+  "relationships": [{ "type": "implements", "targetArtifactId": "SPEC-0001" }],
+  "references": [{ "artifactId": "SPEC-0001", "relationship": "references" }],
+  "knowledgeNodes": [{ "id": "KN-0002", "artifactId": "TASK-000001" }]
+}

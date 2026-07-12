@@ -1,0 +1,11 @@
+{
+  "id": "DOC-0001",
+  "type": { "value": "document" },
+  "version": { "value": "0.1.0" },
+  "status": { "value": "draft" },
+  "sections": [],
+  "dependencies": [],
+  "relationships": [],
+  "references": [],
+  "knowledgeNodes": []
+}

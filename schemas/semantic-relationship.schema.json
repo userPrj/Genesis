@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genesis.dev/schemas/semantic-relationship.schema.json",
+  "title": "Genesis Semantic Relationship",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "targetArtifactId"],
+  "properties": {
+    "type": { "type": "string", "minLength": 1 },
+    "targetArtifactId": { "type": "string", "minLength": 1 }
+  }
+}

@@ -1,0 +1,4 @@
+artifact "HelloWorld" {
+  type = "Specification"
+  description = "First EKL document"
+}
